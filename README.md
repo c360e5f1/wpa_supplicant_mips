@@ -38,3 +38,5 @@ This document explains how to setup a Debian chroot environment to build wpa_sup
 # Driver interface for Linux MACsec drivers
 #CONFIG_DRIVER_MACSEC_LINUX=y
 ```
+# Sources and References
+* https://lochnair.net/2016/10/05/build-environment-for-mips/
